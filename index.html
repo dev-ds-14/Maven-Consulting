@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maven Consulting Services x Digital Scholar | One-on-One AI Training, 4-Hour Intensive</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #F5EDD6;
+    --gold-pale: #FBF7EE;
+    --ink: #1A1410;
+    --ink-mid: #3D3228;
+    --ink-soft: #6B5C4E;
+    --ink-muted: #9E8E82;
+    --cream: #FDFAF5;
+    --cream-dark: #F3EDE3;
+    --white: #FFFFFF;
+    --border: rgba(201,168,76,0.25);
+    --border-light: rgba(201,168,76,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* COVER */
+  .cover {
+    background: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -120px; right: -120px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.15);
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -80px;
+    width: 340px; height: 340px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.10);
+  }
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative; z-index: 1;
+  }
+  .brand-mark {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .confidential-tag {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.6);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+  .cover-body { position: relative; z-index: 1; }
+  .cover-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .cover-eyebrow::before {
+    content: '';
+    width: 32px; height: 1px;
+    background: var(--gold);
+    display: inline-block;
+  }
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5.4vw, 64px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+  .cover-title span { color: var(--gold); font-style: italic; }
+  .cover-subtitle {
+    font-size: 15px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 56px;
+    max-width: 560px;
+    line-height: 1.65;
+  }
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 800px;
+  }
+  .meta-item {
+    padding: 20px 24px;
+    border-right: 1px solid rgba(201,168,76,0.15);
+  }
+  .meta-item:last-child { border-right: none; }
+  .meta-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.6);
+    margin-bottom: 6px;
+  }
+  .meta-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--white);
+    line-height: 1.3;
+  }
+  .cover-bottom {
+    position: relative; z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid rgba(201,168,76,0.15);
+    padding-top: 28px;
+  }
+  .prepared-by {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    font-weight: 300;
+  }
+  .prepared-by strong {
+    color: rgba(255,255,255,0.75);
+    font-weight: 500;
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
+  }
+  .contact-info {
+    text-align: right;
+    font-size: 11px;
+    color: rgba(201,168,76,0.55);
+    line-height: 1.8;
+  }
+
+  /* MAIN */
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px;
+  }
+
+  /* OBJECTIVE BLOCK */
+  .objective-block {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 48px 52px;
+    margin-bottom: 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  .objective-block::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.12);
+  }
+  .obj-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .objective-block p {
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.75;
+    max-width: 660px;
+    position: relative; z-index: 1;
+  }
+  .objective-block p strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  /* SECTION HEADER */
+  .section-header { margin-bottom: 40px; }
+  .section-eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-eyebrow::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    max-width: 60px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .section-divider {
+    border: none;
+    border-top: 1px solid var(--border-light);
+    margin: 64px 0;
+  }
+
+  /* AGENDA PILLS */
+  .phase-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .phase-pill {
+    border-radius: 14px;
+    padding: 28px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .phase-pill.p1 { background: var(--ink); }
+  .phase-pill.p2 { background: var(--ink-mid); }
+  .phase-pill::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 150px; height: 150px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .pill-tag {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .pill-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+  .pill-desc {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    position: relative; z-index: 1;
+  }
+
+  /* MODULE CARDS */
+  .modules-section { margin-bottom: 72px; }
+  .module-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+  .module-header {
+    background: var(--ink);
+    padding: 22px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .module-header-left { display: flex; align-items: center; gap: 16px; }
+  .module-num {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.6);
+    white-space: nowrap;
+  }
+  .module-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.3;
+  }
+  .module-body { padding: 28px 32px; }
+  .module-desc {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    font-style: italic;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .module-topics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    margin-bottom: 20px;
+  }
+  .topic-item {
+    font-size: 13px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+  .topic-item::before {
+    content: '\2022';
+    color: var(--gold);
+    flex-shrink: 0;
+    font-size: 12px;
+    margin-top: 1px;
+  }
+  .module-outcome {
+    background: var(--gold-pale);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 13px;
+    color: var(--ink-mid);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .module-outcome strong {
+    color: var(--gold);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  /* PHASE LABEL BANNER */
+  .phase-banner {
+    border-radius: 16px;
+    padding: 36px 40px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .phase-banner.p1 { background: var(--ink); }
+  .phase-banner::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 280px; height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .phase-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -50px; left: -50px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.08);
+  }
+  .pb-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+    position: relative; z-index: 1;
+  }
+  .pb-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3.2vw, 32px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 10px;
+    position: relative; z-index: 1;
+  }
+  .pb-meta {
+    font-size: 13px;
+    color: rgba(201,168,76,0.6);
+    position: relative; z-index: 1;
+  }
+  .pb-desc {
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+    margin-top: 12px;
+    line-height: 1.65;
+    max-width: 640px;
+    position: relative; z-index: 1;
+  }
+
+  /* INCLUSIONS */
+  .inclusions {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 36px;
+    margin-bottom: 72px;
+  }
+  .inclusions h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 24px;
+  }
+  .inclusions-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .inclusion-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .tick {
+    width: 18px; height: 18px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ink);
+    min-width: 18px;
+  }
+
+  /* DELIVERY TABLE */
+  .delivery-table {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 72px;
+  }
+  .delivery-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .delivery-row:last-child { border-bottom: none; }
+  .delivery-label {
+    background: var(--gold-pale);
+    padding: 16px 24px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-mid);
+    display: flex;
+    align-items: center;
+    border-right: 1px solid var(--border);
+  }
+  .delivery-value {
+    padding: 16px 24px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+  }
+  .delivery-value.highlight {
+    color: var(--ink-mid);
+    font-weight: 500;
+  }
+
+  /* NOTES / COMMERCIALS */
+  .notes-section {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 40px 48px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .notes-section::before {
+    content: '';
+    position: absolute;
+    bottom: -80px; right: -80px;
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .notes-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 20px;
+    position: relative; z-index: 1;
+  }
+  .note-item {
+    display: flex;
+    gap: 14px;
+    font-size: 13.5px;
+    color: rgba(253,250,245,0.6);
+    margin-bottom: 12px;
+    line-height: 1.65;
+    position: relative; z-index: 1;
+  }
+  .note-item::before {
+    content: '\2192';
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .note-item:last-child { margin-bottom: 0; }
+
+  /* ABOUT */
+  .about-section {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 52px 56px;
+    margin-bottom: 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  .about-section::before {
+    content: '';
+    position: absolute;
+    bottom: -100px; right: -100px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .about-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .avatar {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: rgba(201,168,76,0.12);
+    border: 2px solid rgba(201,168,76,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .about-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.2;
+  }
+  .about-title-line {
+    font-size: 13px;
+    color: rgba(201,168,76,0.65);
+    margin-top: 3px;
+    font-weight: 300;
+  }
+  .about-section p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.62);
+    line-height: 1.8;
+    max-width: 640px;
+    position: relative; z-index: 1;
+    margin-bottom: 8px;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 32px;
+    position: relative; z-index: 1;
+  }
+  .astat {
+    border: 1px solid rgba(201,168,76,0.15);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .astat .aval {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.15;
+    margin-bottom: 5px;
+  }
+  .astat .albl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    line-height: 1.4;
+  }
+
+  /* CTA BLOCK */
+  .cta-block {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 52px 56px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 72px;
+  }
+  .cta-block::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 280px; height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.1);
+  }
+  .cta-block::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.08);
+  }
+  .cta-block h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 12px;
+    position: relative; z-index: 1;
+  }
+  .cta-block p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.5);
+    max-width: 540px;
+    margin: 0 auto 28px;
+    line-height: 1.65;
+    position: relative; z-index: 1;
+  }
+  .cta-contact {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 8px;
+    position: relative; z-index: 1;
+  }
+  .cta-links {
+    font-size: 12px;
+    color: rgba(255,255,255,0.25);
+    position: relative; z-index: 1;
+  }
+
+  /* FOOTER */
+  .footer {
+    background: var(--ink);
+    padding: 40px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-brand {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .footer-links { display: flex; gap: 28px; }
+  .footer-links a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+  }
+  .footer-copy {
+    font-size: 11px;
+    color: rgba(255,255,255,0.2);
+    width: 100%;
+    text-align: center;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(201,168,76,0.1);
+  }
+
+  @media (max-width: 700px) {
+    .cover { padding: 40px 28px; }
+    .cover-bottom { flex-direction: column; gap: 20px; }
+    .contact-info { text-align: left; }
+    .cover-meta-grid { grid-template-columns: 1fr 1fr; }
+    .meta-item { border-right: none; border-bottom: 1px solid rgba(201,168,76,0.15); }
+    .meta-item:last-child { border-bottom: none; }
+    .page { padding: 48px 24px; }
+    .objective-block { padding: 32px 28px; }
+    .about-section, .cta-block { padding: 36px 28px; }
+    .footer { padding: 32px 28px; flex-direction: column; align-items: flex-start; }
+    .phase-row { grid-template-columns: 1fr; }
+    .module-topics { grid-template-columns: 1fr; }
+    .module-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .inclusions-grid { grid-template-columns: 1fr; }
+    .delivery-row { grid-template-columns: 1fr; }
+    .delivery-label { border-right: none; border-bottom: 1px solid var(--border); }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-top">
+    <div class="brand-mark">Digital Scholar</div>
+    <div class="confidential-tag">Confidential</div>
+  </div>
+
+  <div class="cover-body">
+    <div class="cover-eyebrow">One-on-One AI Training, Single Session</div>
+    <h1 class="cover-title">Maven Consulting<br>Services <span>x Digital Scholar</span></h1>
+    <p class="cover-subtitle">A single 4-hour intensive built around how Maven actually runs: student case work across eight countries, document drafting under deadline pressure, client communication, and branded reporting, compressed into one focused sitting.</p>
+    <div class="cover-meta-grid">
+      <div class="meta-item">
+        <div class="meta-label">Format</div>
+        <div class="meta-value">One-on-One</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Duration</div>
+        <div class="meta-value">4 Hours, Single Sitting</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Mode</div>
+        <div class="meta-value">Online or Onsite</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Priority Focus</div>
+        <div class="meta-value">Documents &amp; Client Comms</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Built Around</div>
+        <div class="meta-value">Your Real Case Files</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="prepared-by">
+      <strong>Rishi Jain</strong>
+      Founder, Digital Scholar
+    </div>
+    <div class="contact-info">
+      bde@digitalscholar.in<br>
+      digitalscholar.in/corporate-training
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="page">
+
+  <!-- OBJECTIVE -->
+  <div class="objective-block">
+    <div class="obj-label">Programme Objective</div>
+    <p>Maven Consulting Services runs on one person across counselling, document drafting, client communication, branded reporting, content, and analytics. <strong>Four hours is not enough time to build all of it to equal depth, so this session puts almost all of that time against the two areas costing you the most right now: document drafting and review, and client communication. Content, analytics, and team training get a clear, written plan to build on afterward, not a rushed version of the real thing.</strong></p>
+  </div>
+
+  <!-- AGENDA -->
+  <div class="section-header">
+    <div class="section-eyebrow">Session Agenda</div>
+    <h2 class="section-title">One sitting. Four blocks. 4 hours.</h2>
+  </div>
+
+  <div class="phase-row">
+    <div class="phase-pill p1">
+      <div class="pill-tag">0:00 to 0:35</div>
+      <div class="pill-title">Foundations and Your First Claude Project</div>
+      <div class="pill-desc">A fast primer on how Claude works for case-based writing, the C.R.A.F.T. framework in miniature, and one Claude Project set up live for your busiest destination.</div>
+    </div>
+    <div class="phase-pill p2">
+      <div class="pill-tag">0:35 to 2:05 &middot; Priority</div>
+      <div class="pill-title">Document Drafting, SOP Review, and Data Extraction</div>
+      <div class="pill-desc">Built on a real case you bring in: evaluation form to profile summary, then SOP fact-check and voice-match, worked end to end.</div>
+    </div>
+    <div class="phase-pill p2">
+      <div class="pill-tag">2:15 to 3:35 &middot; Priority</div>
+      <div class="pill-title">Client Communication and Branded Deliverables</div>
+      <div class="pill-desc">Your Maven voice profile, two message Skills for your highest-frequency conversations, and one branded report template.</div>
+    </div>
+    <div class="phase-pill p1">
+      <div class="pill-tag">3:35 to 4:00</div>
+      <div class="pill-title">Content, Analytics, and Team Rollout</div>
+      <div class="pill-desc">A working framework, not a full build, plus a written plan for your counselling team and a recommended follow-on session.</div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- INTRO BANNER -->
+  <div class="phase-banner p1">
+    <div class="pb-tag">One Sitting, Fully Hands-On</div>
+    <div class="pb-title">Built Around Your Two Highest-Cost Problems</div>
+    <div class="pb-meta">1 Session &middot; One-on-One &middot; Online or Onsite &middot; 4 Hours, Single Sitting</div>
+    <div class="pb-desc">Four hours covers two full live builds (document drafting and client communication) plus a short foundation and a closing plan. It does not cover content scripting, analytics, and team training to the same depth as a longer programme. Those get a working framework and a clear next step today, with a follow-on session recommended if you want full live builds there too.</div>
+  </div>
+
+  <div class="modules-section">
+
+    <!-- MODULE 1 -->
+    <div class="module-card">
+      <div class="module-header">
+        <div class="module-header-left">
+          <div class="module-num">0:00 to 0:35</div>
+          <div class="module-title">Foundations: Claude as a Case Work Engine</div>
+        </div>
+      </div>
+      <div class="module-body">
+        <div class="module-desc">A fast-moving primer, not a full course. Just enough grounding to make the rest of the session click, then straight into your Project setup.</div>
+        <div class="module-topics">
+          <div class="topic-item">Claude vs ChatGPT vs Gemini, in one line: why Claude reads long documents and matches voice better, the two things SOP work depends on</div>
+          <div class="topic-item">Model choice in practice: Sonnet for daily case work, Opus when a visa narrative is high-stakes</div>
+          <div class="topic-item">The C.R.A.F.T. framework, compressed to the form you will use for the rest of the session: Curate, Refine, Audience</div>
+          <div class="topic-item">Why one Claude Project per destination beats one long, mixed chat history</div>
+        </div>
+        <div style="margin-bottom:16px; margin-top:4px; font-size:11px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold);">Live Build</div>
+        <div class="module-topics" style="margin-bottom:20px;">
+          <div class="topic-item">Set up your first Claude Project for your highest-volume destination, loaded with that country's checklist and narrative structure</div>
+        </div>
+        <div class="module-outcome">
+          <strong>Outcome:</strong>
+          One working Project, and the prompting habit you reuse in every block that follows.
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module-card">
+      <div class="module-header">
+        <div class="module-header-left">
+          <div class="module-num">0:35 to 2:05 &middot; Priority</div>
+          <div class="module-title">Document Drafting, SOP Review, and Data Extraction</div>
+        </div>
+      </div>
+      <div class="module-body">
+        <div class="module-desc">The core of the session. We work end to end on one real, anonymized case you bring in: evaluation form in, fact-checked SOP out, in the student's actual voice.</div>
+        <div class="module-topics">
+          <div class="topic-item">A repeatable extraction workflow: evaluation form and supporting documents in, structured profile summary out</div>
+          <div class="topic-item">A short student voice capture method, trimmed from the full Brain Imprint to the questions that matter most in this format, so the SOP sounds like the applicant, not Maven and not Claude</div>
+          <div class="topic-item">Fact-checking the SOP against the student's own documents: catching dates, grades, and claims that do not line up</div>
+          <div class="topic-item">Removing the specific tells that make writing sound AI-generated</div>
+          <div class="topic-item">The one destination-specific structure point that matters most for the case you bring in today</div>
+        </div>
+        <div style="margin-bottom:16px; margin-top:4px; font-size:11px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold);">Live Build</div>
+        <div class="module-topics" style="margin-bottom:20px;">
+          <div class="topic-item">Run your real case through the full pipeline, evaluation form to profile summary to fact-checked, voice-matched SOP, and save the Skill for reuse on every case after this one</div>
+        </div>
+        <div class="module-outcome">
+          <strong>Outcome:</strong>
+          One finished, fact-checked SOP from today's case, plus a Skill you run on every case from here on.
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module-card">
+      <div class="module-header">
+        <div class="module-header-left">
+          <div class="module-num">2:15 to 3:35 &middot; Priority</div>
+          <div class="module-title">Client Communication and Branded Deliverables</div>
+        </div>
+      </div>
+      <div class="module-body">
+        <div class="module-desc">Starts after a short break. Your communication voice, captured once, then two of your highest-frequency message types and one branded report, built live.</div>
+        <div class="module-topics">
+          <div class="topic-item">Your Maven communication voice, a short version of the Brain Imprint method, applied to you rather than the student</div>
+          <div class="topic-item">Two reusable message Skills, chosen from your highest-frequency conversations: status follow-up, document request, scope or fee clarification, or a difficult update</div>
+          <div class="topic-item">A branded Word or PDF report template, with your fonts, headers, and structure locked in</div>
+          <div class="topic-item">A quick pass on your Excel case tracker, so it updates from your notes instead of being retyped</div>
+          <div class="topic-item">Where the line sits: which client moments should always stay in your own words</div>
+        </div>
+        <div style="margin-bottom:16px; margin-top:4px; font-size:11px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold);">Live Build</div>
+        <div class="module-topics" style="margin-bottom:20px;">
+          <div class="topic-item">Build your two message Skills and your branded report template, then generate one full report end to end</div>
+        </div>
+        <div class="module-outcome">
+          <strong>Outcome:</strong>
+          Two ready-to-use communication Skills and one branded report template you can run starting today.
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module-card">
+      <div class="module-header">
+        <div class="module-header-left">
+          <div class="module-num">3:35 to 4:00</div>
+          <div class="module-title">Content, Analytics, and Team Rollout</div>
+        </div>
+      </div>
+      <div class="module-body">
+        <div class="module-desc">The closing stretch is a framework and a written plan, not a full build. You leave with a clear next step for content, analytics, and your counselling team, plus a recommended follow-on session if you want to go deeper.</div>
+        <div class="module-topics" style="margin-bottom: 20px;">
+          <div class="topic-item">How the same C.R.A.F.T. and voice-profile approach extends to destination guides, reels, and LinkedIn scripts</div>
+          <div class="topic-item">A lightweight way to turn channel analytics into a short insight summary, without building full automation today</div>
+          <div class="topic-item">What belongs in a one-page guide for your counselling team, based on what you built in Modules 2 and 3</div>
+          <div class="topic-item">A recommended order for a follow-on session, if you want full live builds in content, analytics, or team rollout</div>
+        </div>
+        <div class="module-outcome">
+          <strong>Outcome:</strong>
+          A written plan for extending today's Skills into content, analytics, and team training, with a clear next session if you want full builds there too.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- INCLUSIONS -->
+  <div class="inclusions">
+    <h3>What You Walk Away With</h3>
+    <div class="inclusions-grid">
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>Your Maven communication voice profile, a short-form Brain Imprint</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>A student voice capture method for SOPs</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>One Claude Project, set up for your priority destination</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>A working evaluation-form-to-profile-summary Skill</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>An SOP fact-check and voice-match Skill</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>Two reusable client communication Skills</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>One branded report template, Word or PDF</span></div>
+      <div class="inclusion-item"><span class="tick">&#10003;</span><span>A written next-step plan for content, analytics, and team rollout</span></div>
+    </div>
+  </div>
+
+  <!-- DELIVERY -->
+  <div class="section-header">
+    <div class="section-eyebrow">Delivery &amp; Engagement</div>
+    <h2 class="section-title">How the session is delivered</h2>
+  </div>
+
+  <div class="delivery-table">
+    <div class="delivery-row">
+      <div class="delivery-label">Format</div>
+      <div class="delivery-value">One-on-one, single 4-hour sitting, online or onsite.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Pace</div>
+      <div class="delivery-value">One sitting, with a short break recommended around the two-hour mark, after the document drafting block.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Pre-Work (Required)</div>
+      <div class="delivery-value highlight">Send one anonymized evaluation form or case file, one SOP draft, and two or three sample client messages at least two days beforehand, so session time goes to refinement, not setup.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Hands-On Ratio</div>
+      <div class="delivery-value">Nearly the full session runs on your real, anonymized files. Only the closing block is framework and planning rather than a live build.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Customisation</div>
+      <div class="delivery-value">Document drafting and client communication get most of the time, since you flagged those as highest priority. Content, analytics, and team training get a working plan, with a follow-on session recommended for full builds there.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Post-Session</div>
+      <div class="delivery-value">A written next-step plan for content, analytics, and team rollout, plus the Skills and Project built live, ready to use on your next case.</div>
+    </div>
+    <div class="delivery-row">
+      <div class="delivery-label">Investment</div>
+      <div class="delivery-value">See Commercial Proposal below.</div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- ABOUT RISHI -->
+  <div class="about-section">
+    <div class="about-header">
+      <div class="avatar">RJ</div>
+      <div>
+        <div class="about-name">Rishi Jain</div>
+        <div class="about-title-line">Founder, Digital Scholar &middot; AI Trainer &middot; India</div>
+      </div>
+    </div>
+    <p>Rishi Jain is the Co-Founder of Digital Scholar, recognised as the Best Digital Marketing Institute in India in 2024 by Elets. He has delivered AI training to teams at IDP Education, Deloitte, Lakme, Axis Bank, Atlas Copco, and 50+ other organisations across education, banking, FMCG, manufacturing, and edtech.</p>
+    <p>His training is not theoretical. Every session is built around live demonstrations, real workflows, and exercises you use the same day. He does not teach tools. He teaches how to delegate work to AI, then proves it live in the room, on your own files.</p>
+    <div class="about-stats">
+      <div class="astat">
+        <div class="aval">50+</div>
+        <div class="albl">Organisations Trained</div>
+      </div>
+      <div class="astat">
+        <div class="aval">IDP Education</div>
+        <div class="albl">Study-Abroad Sector Experience</div>
+      </div>
+      <div class="astat">
+        <div class="aval">3 Levels</div>
+        <div class="albl">AI Mastery Framework</div>
+      </div>
+      <div class="astat">
+        <div class="aval">4 Hours</div>
+        <div class="albl">One Focused Sitting</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMERCIALS -->
+  <div class="section-header">
+    <div class="section-eyebrow">Commercial Proposal</div>
+    <h2 class="section-title">Investment</h2>
+  </div>
+
+  <div class="notes-section">
+    <h3>4-Hour Session Fee</h3>
+    <div class="note-item">Total investment for the 4-hour one-on-one session: <strong style="color: var(--gold);">&#8377;1,50,000 + GST</strong></div>
+    <div class="note-item">Includes full delivery of all four modules (Foundations, Document Drafting and Data Extraction, Client Communication and Branded Deliverables, and the Content/Analytics/Team Rollout plan), plus the Skills, Claude Project, and templates built live in the session.</div>
+    <div class="note-item">A follow-on session for deeper, live-build work on content, analytics, or team rollout is scoped and priced separately.</div>
+  </div>
+
+  <div class="inclusions" style="margin-bottom: 72px;">
+    <h3>Payment Terms</h3>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px;">
+      <div style="background: var(--gold-pale); border: 1px solid var(--border); border-radius: 12px; padding: 24px 28px;">
+        <div style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">First Instalment</div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--ink); margin-bottom: 6px;">50%</div>
+        <div style="font-size: 13px; color: var(--ink-soft); line-height: 1.6;">Advance payment to confirm the engagement and block the session date.</div>
+      </div>
+      <div style="background: var(--gold-pale); border: 1px solid var(--border); border-radius: 12px; padding: 24px 28px;">
+        <div style="font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Second Instalment</div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--ink); margin-bottom: 6px;">50%</div>
+        <div style="font-size: 13px; color: var(--ink-soft); line-height: 1.6;">Balance due 48 hours before the session begins.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <h2>Ready to begin?</h2>
+    <p>Confirm the session and send across one case file, one SOP draft, and a few sample client messages beforehand, so all four hours go straight to building, not setup.</p>
+    <div class="cta-contact">bde@digitalscholar.in</div>
+    <div class="cta-links">digitalscholar.in/corporate-training-2/ &nbsp;&middot;&nbsp; linkedin.com/in/rrishijain</div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-brand">Rishi Jain &middot; Digital Scholar</div>
+  <div class="footer-links">
+    <a href="mailto:bde@digitalscholar.in">bde@digitalscholar.in</a>
+    <a href="https://digitalscholar.in/corporate-training-2/" target="_blank">digitalscholar.in</a>
+    <a href="https://www.linkedin.com/in/rrishijain/" target="_blank">linkedin.com/in/rrishijain</a>
+  </div>
+  <div class="footer-copy">Maven Consulting Services x Digital Scholar | One-on-One AI Training, 4-Hour Intensive | Confidential</div>
+</div>
+
+</body>
+</html>
